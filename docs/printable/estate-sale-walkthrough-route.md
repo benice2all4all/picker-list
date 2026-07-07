@@ -2,6 +2,8 @@
 
 Use this route when you walk into a sale and need to find the money fast.
 
+Companion printout: [`estate-sale-holy-shit-master-list.md`](estate-sale-holy-shit-master-list.md) for the stop-and-investigate item list.
+
 ## Before entering
 
 - Check sale photos for the obvious target categories.

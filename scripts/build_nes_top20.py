@@ -7,6 +7,8 @@ repo = Path(__file__).resolve().parents[1]
 outdoc = repo / 'docs/category-guides/nes-top-20-most-valuable.md'
 assetdir = repo / 'assets/images/nes-top-20'
 assetdir.mkdir(parents=True, exist_ok=True)
+ENTRY_COUNT = 60
+CHECKED_DATE = '2026-07-07'
 
 url = 'https://www.pricecharting.com/console/nes?sort=highest-price'
 r = requests.get(url, headers={'User-Agent': 'Mozilla/5.0'}, timeout=30)
@@ -29,7 +31,7 @@ for tr in soup.select('#games_table tr')[1:]:
     if imgsrc:
         imgsrc = imgsrc.replace('/60.jpg', '/240.jpg')
     rows.append(dict(title=title, href=href, loose=loose, cib=cib, new=new, img=imgsrc))
-rows = rows[:20]
+rows = rows[:ENTRY_COUNT]
 
 def slugify(s):
     return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
@@ -67,11 +69,11 @@ notes = {
 }
 
 lines = []
-lines.append('# Top 20 Most Valuable NES Games & Cartridges')
+lines.append('# Top 60 Most Valuable NES Games & Cartridges')
 lines.append('')
 lines.append('Printable picker guide for spotting high-value NES targets at estate sales, garage sales, flea markets, thrift stores, and game lots.')
 lines.append('')
-lines.append('**Value source:** PriceCharting NES highest loose-price list, checked **2026-07-07**. Values move; verify sold comps before paying up.')
+lines.append(f'**Value source:** PriceCharting NES highest loose-price list, checked **{CHECKED_DATE}**. Values move; verify sold comps before paying up.')
 lines.append('')
 lines.append('**Important:** this list includes oddball Nintendo service/test cartridges and a few hardware/display entries because they appear in NES value lists. For field picking, the most realistic normal retail-game targets here are **Little Samson**, **Flintstones: Surprise at Dinosaur Peak**, **Power Blade 2**, **Panic Restaurant**, and **Mega Man 5-screw**.')
 lines.append('')
@@ -89,13 +91,13 @@ lines.append('')
 lines.append('| Rank | Image | Title | Loose | CIB | New/Sealed | Picker note |')
 lines.append('|---:|---|---|---:|---:|---:|---|')
 for i, item in enumerate(rows, 1):
-    note = notes.get(item['title'], ('', ''))[0]
+    note = notes.get(item['title'], ('High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.', 'Authenticate before paying serious money; high-value NES carts are common repro targets.'))[0]
     lines.append(f"| {i} | <img src=\"{item['local_img']}\" width=\"80\"> | [{item['title']}]({item['href']}) | {item['loose'] or '—'} | {item['cib'] or '—'} | {item['new'] or '—'} | {note} |")
 lines.append('')
 lines.append('## Field entries')
 lines.append('')
 for i, item in enumerate(rows, 1):
-    note, warning = notes.get(item['title'], ('', ''))
+    note, warning = notes.get(item['title'], ('High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.', 'Authenticate before paying serious money; high-value NES carts are common repro targets.'))
     lines.append(f"### {i}. {item['title']}")
     lines.append('')
     lines.append(f"<img src=\"{item['local_img']}\" width=\"180\">")
@@ -137,6 +139,6 @@ lines.append('')
 outdoc.parent.mkdir(parents=True, exist_ok=True)
 outdoc.write_text('\n'.join(lines) + '\n', encoding='utf-8')
 (repo / 'data').mkdir(exist_ok=True)
-(repo / 'data/nes-top-20-pricecharting-2026-07-07.json').write_text(json.dumps(rows, indent=2), encoding='utf-8')
+(repo / f'data/nes-top-{ENTRY_COUNT}-pricecharting-{CHECKED_DATE}.json').write_text(json.dumps(rows, indent=2), encoding='utf-8')
 print(outdoc)
 print('rows', len(rows), 'images', len(list(assetdir.glob('*.jpg'))))

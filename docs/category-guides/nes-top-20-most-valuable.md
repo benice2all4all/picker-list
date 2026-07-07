@@ -1,4 +1,4 @@
-# Top 20 Most Valuable NES Games & Cartridges
+# Top 60 Most Valuable NES Games & Cartridges
 
 Printable picker guide for spotting high-value NES targets at estate sales, garage sales, flea markets, thrift stores, and game lots.
 
@@ -39,6 +39,46 @@ Printable picker guide for spotting high-value NES targets at estate sales, gara
 | 18 | <img src="../../assets/images/nes-top-20/panic-restaurant.jpg" width="80"> | [Panic Restaurant](https://www.pricecharting.com/game/nes/panic-restaurant) | $1,099.24 | $2,250.00 | $9,000.00 | Late-release Taito platformer. Valuable, colorful label; realistic estate/garage sale target. |
 | 19 | <img src="../../assets/images/nes-top-20/control-deck-test-cartridge.jpg" width="80"> | [Control Deck Test Cartridge](https://www.pricecharting.com/game/nes/control-deck-test-cartridge) | $1,082.13 | — | — | Nintendo service diagnostic cart for control deck testing. |
 | 20 | <img src="../../assets/images/nes-top-20/port-test-cartridge.jpg" width="80"> | [Port Test Cartridge](https://www.pricecharting.com/game/nes/port-test-cartridge) | $1,061.89 | — | — | Nintendo service diagnostic cartridge for port testing. |
+| 21 | <img src="../../assets/images/nes-top-20/sharp-nintendo-nes-tv.jpg" width="80"> | [Sharp Nintendo NES TV](https://www.pricecharting.com/game/nes/sharp-nintendo-nes-tv) | $994.32 | $1,615.50 | $6,554.29 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 22 | <img src="../../assets/images/nes-top-20/bonk-s-adventure.jpg" width="80"> | [Bonk's Adventure](https://www.pricecharting.com/game/nes/bonk%27s-adventure) | $900.00 | $3,275.53 | $13,102.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 23 | <img src="../../assets/images/nes-top-20/jaws-5-screw.jpg" width="80"> | [Jaws [5 Screw]](https://www.pricecharting.com/game/nes/jaws-5-screw) | $850.00 | $923.84 | $3,695.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 24 | <img src="../../assets/images/nes-top-20/retrovision.jpg" width="80"> | [RetroVision](https://www.pricecharting.com/game/nes/retrovision) | $725.88 | — | — | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 25 | <img src="../../assets/images/nes-top-20/nintendo-nes-deluxe-set-console.jpg" width="80"> | [Nintendo NES Deluxe Set Console](https://www.pricecharting.com/game/nes/nintendo-nes-deluxe-set-console) | $724.09 | $799.25 | $1,537.32 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 26 | <img src="../../assets/images/nes-top-20/gotcha-5-screw.jpg" width="80"> | [Gotcha [5 Screw]](https://www.pricecharting.com/game/nes/gotcha-5-screw) | $649.99 | $1,550.00 | $6,200.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 27 | <img src="../../assets/images/nes-top-20/analogue-nt-mini.jpg" width="80"> | [Analogue NT Mini](https://www.pricecharting.com/game/nes/analogue-nt-mini) | $607.51 | $1,049.00 | $1,170.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 28 | <img src="../../assets/images/nes-top-20/mega-man-10.jpg" width="80"> | [Mega Man 10](https://www.pricecharting.com/game/nes/mega-man-10) | $550.00 | — | $541.37 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 29 | <img src="../../assets/images/nes-top-20/ntf2-test-cartridge.jpg" width="80"> | [NTF2 Test Cartridge](https://www.pricecharting.com/game/nes/ntf2-test-cartridge) | $530.00 | $649.11 | — | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 30 | <img src="../../assets/images/nes-top-20/kid-klown-in-night-mayor-world.jpg" width="80"> | [Kid Klown in Night Mayor World](https://www.pricecharting.com/game/nes/kid-klown-in-night-mayor-world) | $528.72 | $1,638.00 | $6,552.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 31 | <img src="../../assets/images/nes-top-20/galf-gold.jpg" width="80"> | [Galf [Gold]](https://www.pricecharting.com/game/nes/galf-gold) | $519.02 | $1,816.57 | $7,370.08 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 32 | <img src="../../assets/images/nes-top-20/cowboy-kid.jpg" width="80"> | [Cowboy Kid](https://www.pricecharting.com/game/nes/cowboy-kid) | $503.36 | $1,118.30 | $2,138.73 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 33 | <img src="../../assets/images/nes-top-20/nes-counter-test-station.jpg" width="80"> | [NES Counter Test Station](https://www.pricecharting.com/game/nes/nes-counter-test-station) | $500.00 | $1,750.00 | $7,100.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 34 | <img src="../../assets/images/nes-top-20/anamanaguchi-power-supply-10th-anniversary-cart.jpg" width="80"> | [Anamanaguchi: Power Supply 10th Anniversary Cart](https://www.pricecharting.com/game/nes/anamanaguchi-power-supply-10th-anniversary-cart) | $500.00 | — | — | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 35 | <img src="../../assets/images/nes-top-20/dawn-metropolis-10th-anniversary-homewbrew.jpg" width="80"> | [Dawn Metropolis [10th Anniversary Homewbrew]](https://www.pricecharting.com/game/nes/dawn-metropolis-10th-anniversary-homewbrew) | $500.00 | — | — | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 36 | <img src="../../assets/images/nes-top-20/zombie-nation.jpg" width="80"> | [Zombie Nation](https://www.pricecharting.com/game/nes/zombie-nation) | $499.99 | $1,079.02 | $4,316.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 37 | <img src="../../assets/images/nes-top-20/bubble-bobble-part-2.jpg" width="80"> | [Bubble Bobble Part 2](https://www.pricecharting.com/game/nes/bubble-bobble-part-2) | $449.99 | $1,399.50 | $5,598.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 38 | <img src="../../assets/images/nes-top-20/dragon-fighter.jpg" width="80"> | [Dragon Fighter](https://www.pricecharting.com/game/nes/dragon-fighter) | $409.00 | $765.00 | $3,060.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 39 | <img src="../../assets/images/nes-top-20/wacky-races.jpg" width="80"> | [Wacky Races](https://www.pricecharting.com/game/nes/wacky-races) | $404.09 | $936.59 | $3,746.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 40 | <img src="../../assets/images/nes-top-20/nintendo-world-championship-25th-anniversary.jpg" width="80"> | [Nintendo World Championship [25th Anniversary]](https://www.pricecharting.com/game/nes/nintendo-world-championship-25th-anniversary) | $395.00 | $764.97 | — | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 41 | <img src="../../assets/images/nes-top-20/caltron-6-in-1.jpg" width="80"> | [Caltron 6-in-1](https://www.pricecharting.com/game/nes/caltron-6-in-1) | $391.48 | $589.86 | $550.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 42 | <img src="../../assets/images/nes-top-20/clu-clu-land-test-cartridge.jpg" width="80"> | [Clu Clu Land Test Cartridge](https://www.pricecharting.com/game/nes/clu-clu-land-test-cartridge) | $384.00 | $1,344.00 | $5,452.80 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 43 | <img src="../../assets/images/nes-top-20/mike-tyson-s-punch-out-5-screw.jpg" width="80"> | [Mike Tyson's Punch-Out [5 Screw]](https://www.pricecharting.com/game/nes/mike-tyson%27s-punch-out-5-screw) | $380.28 | $500.00 | $2,000.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 44 | <img src="../../assets/images/nes-top-20/gun-nac.jpg" width="80"> | [Gun-Nac](https://www.pricecharting.com/game/nes/gun-nac) | $368.00 | $993.41 | $2,000.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 45 | <img src="../../assets/images/nes-top-20/stack-up-accessories.jpg" width="80"> | [Stack-Up Accessories](https://www.pricecharting.com/game/nes/stack-up-accessories) | $350.00 | $1,225.00 | $4,970.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 46 | <img src="../../assets/images/nes-top-20/game-genie-top-loader-adaptor.jpg" width="80"> | [Game Genie Top Loader Adaptor](https://www.pricecharting.com/game/nes/game-genie-top-loader-adaptor) | $348.40 | $399.99 | $1,600.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 47 | <img src="../../assets/images/nes-top-20/chip-and-dale-rescue-rangers-2.jpg" width="80"> | [Chip and Dale Rescue Rangers 2](https://www.pricecharting.com/game/nes/chip-and-dale-rescue-rangers-2) | $347.05 | $1,037.99 | $4,152.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 48 | <img src="../../assets/images/nes-top-20/menace-beach.jpg" width="80"> | [Menace Beach](https://www.pricecharting.com/game/nes/menace-beach) | $328.28 | $499.99 | $2,000.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 49 | <img src="../../assets/images/nes-top-20/mighty-final-fight.jpg" width="80"> | [Mighty Final Fight](https://www.pricecharting.com/game/nes/mighty-final-fight) | $327.48 | $812.91 | $3,252.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 50 | <img src="../../assets/images/nes-top-20/retro-usb-avs.jpg" width="80"> | [Retro USB AVS](https://www.pricecharting.com/game/nes/retro-usb-avs) | $323.74 | $525.63 | $749.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 51 | <img src="../../assets/images/nes-top-20/sword-master.jpg" width="80"> | [Sword Master](https://www.pricecharting.com/game/nes/sword-master) | $319.00 | $900.00 | $3,600.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 52 | <img src="../../assets/images/nes-top-20/jetsons-cogswell-s-caper.jpg" width="80"> | [Jetsons Cogswell's Caper](https://www.pricecharting.com/game/nes/jetsons-cogswell%27s-caper) | $314.27 | $875.00 | $3,500.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 53 | <img src="../../assets/images/nes-top-20/snow-brothers.jpg" width="80"> | [Snow Brothers](https://www.pricecharting.com/game/nes/snow-brothers) | $312.88 | $1,155.43 | $4,622.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 54 | <img src="../../assets/images/nes-top-20/duck-tales-2.jpg" width="80"> | [Duck Tales 2](https://www.pricecharting.com/game/nes/duck-tales-2) | $312.48 | $833.43 | $3,334.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 55 | <img src="../../assets/images/nes-top-20/silent-assault-black.jpg" width="80"> | [Silent Assault [Black]](https://www.pricecharting.com/game/nes/silent-assault-black) | $300.00 | $551.25 | $2,236.50 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 56 | <img src="../../assets/images/nes-top-20/dragon-feet-homebrew.jpg" width="80"> | [Dragon Feet [Homebrew]](https://www.pricecharting.com/game/nes/dragon-feet-homebrew) | $300.00 | — | — | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 57 | <img src="../../assets/images/nes-top-20/tecmo-nba-basketball-n7.jpg" width="80"> | [Tecmo NBA Basketball [N7]](https://www.pricecharting.com/game/nes/tecmo-nba-basketball-n7) | $299.99 | $741.34 | $2,965.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 58 | <img src="../../assets/images/nes-top-20/secret-scout-blue.jpg" width="80"> | [Secret Scout [Blue]](https://www.pricecharting.com/game/nes/secret-scout-blue) | $295.06 | $1,032.61 | $4,189.43 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 59 | <img src="../../assets/images/nes-top-20/moon-ranger.jpg" width="80"> | [Moon Ranger](https://www.pricecharting.com/game/nes/moon-ranger) | $290.00 | $372.04 | $1,488.00 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
+| 60 | <img src="../../assets/images/nes-top-20/nintendo-nes-test-market-console.jpg" width="80"> | [Nintendo NES Test Market Console](https://www.pricecharting.com/game/nes/nintendo-nes-test-market-console) | $283.24 | $749.50 | $1,899.99 | High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up. |
 
 ## Field entries
 
@@ -261,6 +301,446 @@ Printable picker guide for spotting high-value NES targets at estate sales, gara
 - **What to look for:** Nintendo service diagnostic cartridge for port testing.
 - **Caution:** Service cart; label-only identification is not enough.
 - **Value page:** https://www.pricecharting.com/game/nes/port-test-cartridge
+
+### 21. Sharp Nintendo NES TV
+
+<img src="../../assets/images/nes-top-20/sharp-nintendo-nes-tv.jpg" width="180">
+
+- **Loose:** $994.32
+- **CIB:** $1,615.50
+- **New/sealed:** $6,554.29
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/sharp-nintendo-nes-tv
+
+### 22. Bonk's Adventure
+
+<img src="../../assets/images/nes-top-20/bonk-s-adventure.jpg" width="180">
+
+- **Loose:** $900.00
+- **CIB:** $3,275.53
+- **New/sealed:** $13,102.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/bonk%27s-adventure
+
+### 23. Jaws [5 Screw]
+
+<img src="../../assets/images/nes-top-20/jaws-5-screw.jpg" width="180">
+
+- **Loose:** $850.00
+- **CIB:** $923.84
+- **New/sealed:** $3,695.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/jaws-5-screw
+
+### 24. RetroVision
+
+<img src="../../assets/images/nes-top-20/retrovision.jpg" width="180">
+
+- **Loose:** $725.88
+- **CIB:** —
+- **New/sealed:** —
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/retrovision
+
+### 25. Nintendo NES Deluxe Set Console
+
+<img src="../../assets/images/nes-top-20/nintendo-nes-deluxe-set-console.jpg" width="180">
+
+- **Loose:** $724.09
+- **CIB:** $799.25
+- **New/sealed:** $1,537.32
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/nintendo-nes-deluxe-set-console
+
+### 26. Gotcha [5 Screw]
+
+<img src="../../assets/images/nes-top-20/gotcha-5-screw.jpg" width="180">
+
+- **Loose:** $649.99
+- **CIB:** $1,550.00
+- **New/sealed:** $6,200.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/gotcha-5-screw
+
+### 27. Analogue NT Mini
+
+<img src="../../assets/images/nes-top-20/analogue-nt-mini.jpg" width="180">
+
+- **Loose:** $607.51
+- **CIB:** $1,049.00
+- **New/sealed:** $1,170.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/analogue-nt-mini
+
+### 28. Mega Man 10
+
+<img src="../../assets/images/nes-top-20/mega-man-10.jpg" width="180">
+
+- **Loose:** $550.00
+- **CIB:** —
+- **New/sealed:** $541.37
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/mega-man-10
+
+### 29. NTF2 Test Cartridge
+
+<img src="../../assets/images/nes-top-20/ntf2-test-cartridge.jpg" width="180">
+
+- **Loose:** $530.00
+- **CIB:** $649.11
+- **New/sealed:** —
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/ntf2-test-cartridge
+
+### 30. Kid Klown in Night Mayor World
+
+<img src="../../assets/images/nes-top-20/kid-klown-in-night-mayor-world.jpg" width="180">
+
+- **Loose:** $528.72
+- **CIB:** $1,638.00
+- **New/sealed:** $6,552.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/kid-klown-in-night-mayor-world
+
+### 31. Galf [Gold]
+
+<img src="../../assets/images/nes-top-20/galf-gold.jpg" width="180">
+
+- **Loose:** $519.02
+- **CIB:** $1,816.57
+- **New/sealed:** $7,370.08
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/galf-gold
+
+### 32. Cowboy Kid
+
+<img src="../../assets/images/nes-top-20/cowboy-kid.jpg" width="180">
+
+- **Loose:** $503.36
+- **CIB:** $1,118.30
+- **New/sealed:** $2,138.73
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/cowboy-kid
+
+### 33. NES Counter Test Station
+
+<img src="../../assets/images/nes-top-20/nes-counter-test-station.jpg" width="180">
+
+- **Loose:** $500.00
+- **CIB:** $1,750.00
+- **New/sealed:** $7,100.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/nes-counter-test-station
+
+### 34. Anamanaguchi: Power Supply 10th Anniversary Cart
+
+<img src="../../assets/images/nes-top-20/anamanaguchi-power-supply-10th-anniversary-cart.jpg" width="180">
+
+- **Loose:** $500.00
+- **CIB:** —
+- **New/sealed:** —
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/anamanaguchi-power-supply-10th-anniversary-cart
+
+### 35. Dawn Metropolis [10th Anniversary Homewbrew]
+
+<img src="../../assets/images/nes-top-20/dawn-metropolis-10th-anniversary-homewbrew.jpg" width="180">
+
+- **Loose:** $500.00
+- **CIB:** —
+- **New/sealed:** —
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/dawn-metropolis-10th-anniversary-homewbrew
+
+### 36. Zombie Nation
+
+<img src="../../assets/images/nes-top-20/zombie-nation.jpg" width="180">
+
+- **Loose:** $499.99
+- **CIB:** $1,079.02
+- **New/sealed:** $4,316.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/zombie-nation
+
+### 37. Bubble Bobble Part 2
+
+<img src="../../assets/images/nes-top-20/bubble-bobble-part-2.jpg" width="180">
+
+- **Loose:** $449.99
+- **CIB:** $1,399.50
+- **New/sealed:** $5,598.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/bubble-bobble-part-2
+
+### 38. Dragon Fighter
+
+<img src="../../assets/images/nes-top-20/dragon-fighter.jpg" width="180">
+
+- **Loose:** $409.00
+- **CIB:** $765.00
+- **New/sealed:** $3,060.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/dragon-fighter
+
+### 39. Wacky Races
+
+<img src="../../assets/images/nes-top-20/wacky-races.jpg" width="180">
+
+- **Loose:** $404.09
+- **CIB:** $936.59
+- **New/sealed:** $3,746.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/wacky-races
+
+### 40. Nintendo World Championship [25th Anniversary]
+
+<img src="../../assets/images/nes-top-20/nintendo-world-championship-25th-anniversary.jpg" width="180">
+
+- **Loose:** $395.00
+- **CIB:** $764.97
+- **New/sealed:** —
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/nintendo-world-championship-25th-anniversary
+
+### 41. Caltron 6-in-1
+
+<img src="../../assets/images/nes-top-20/caltron-6-in-1.jpg" width="180">
+
+- **Loose:** $391.48
+- **CIB:** $589.86
+- **New/sealed:** $550.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/caltron-6-in-1
+
+### 42. Clu Clu Land Test Cartridge
+
+<img src="../../assets/images/nes-top-20/clu-clu-land-test-cartridge.jpg" width="180">
+
+- **Loose:** $384.00
+- **CIB:** $1,344.00
+- **New/sealed:** $5,452.80
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/clu-clu-land-test-cartridge
+
+### 43. Mike Tyson's Punch-Out [5 Screw]
+
+<img src="../../assets/images/nes-top-20/mike-tyson-s-punch-out-5-screw.jpg" width="180">
+
+- **Loose:** $380.28
+- **CIB:** $500.00
+- **New/sealed:** $2,000.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/mike-tyson%27s-punch-out-5-screw
+
+### 44. Gun-Nac
+
+<img src="../../assets/images/nes-top-20/gun-nac.jpg" width="180">
+
+- **Loose:** $368.00
+- **CIB:** $993.41
+- **New/sealed:** $2,000.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/gun-nac
+
+### 45. Stack-Up Accessories
+
+<img src="../../assets/images/nes-top-20/stack-up-accessories.jpg" width="180">
+
+- **Loose:** $350.00
+- **CIB:** $1,225.00
+- **New/sealed:** $4,970.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/stack-up-accessories
+
+### 46. Game Genie Top Loader Adaptor
+
+<img src="../../assets/images/nes-top-20/game-genie-top-loader-adaptor.jpg" width="180">
+
+- **Loose:** $348.40
+- **CIB:** $399.99
+- **New/sealed:** $1,600.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/game-genie-top-loader-adaptor
+
+### 47. Chip and Dale Rescue Rangers 2
+
+<img src="../../assets/images/nes-top-20/chip-and-dale-rescue-rangers-2.jpg" width="180">
+
+- **Loose:** $347.05
+- **CIB:** $1,037.99
+- **New/sealed:** $4,152.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/chip-and-dale-rescue-rangers-2
+
+### 48. Menace Beach
+
+<img src="../../assets/images/nes-top-20/menace-beach.jpg" width="180">
+
+- **Loose:** $328.28
+- **CIB:** $499.99
+- **New/sealed:** $2,000.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/menace-beach
+
+### 49. Mighty Final Fight
+
+<img src="../../assets/images/nes-top-20/mighty-final-fight.jpg" width="180">
+
+- **Loose:** $327.48
+- **CIB:** $812.91
+- **New/sealed:** $3,252.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/mighty-final-fight
+
+### 50. Retro USB AVS
+
+<img src="../../assets/images/nes-top-20/retro-usb-avs.jpg" width="180">
+
+- **Loose:** $323.74
+- **CIB:** $525.63
+- **New/sealed:** $749.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/retro-usb-avs
+
+### 51. Sword Master
+
+<img src="../../assets/images/nes-top-20/sword-master.jpg" width="180">
+
+- **Loose:** $319.00
+- **CIB:** $900.00
+- **New/sealed:** $3,600.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/sword-master
+
+### 52. Jetsons Cogswell's Caper
+
+<img src="../../assets/images/nes-top-20/jetsons-cogswell-s-caper.jpg" width="180">
+
+- **Loose:** $314.27
+- **CIB:** $875.00
+- **New/sealed:** $3,500.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/jetsons-cogswell%27s-caper
+
+### 53. Snow Brothers
+
+<img src="../../assets/images/nes-top-20/snow-brothers.jpg" width="180">
+
+- **Loose:** $312.88
+- **CIB:** $1,155.43
+- **New/sealed:** $4,622.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/snow-brothers
+
+### 54. Duck Tales 2
+
+<img src="../../assets/images/nes-top-20/duck-tales-2.jpg" width="180">
+
+- **Loose:** $312.48
+- **CIB:** $833.43
+- **New/sealed:** $3,334.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/duck-tales-2
+
+### 55. Silent Assault [Black]
+
+<img src="../../assets/images/nes-top-20/silent-assault-black.jpg" width="180">
+
+- **Loose:** $300.00
+- **CIB:** $551.25
+- **New/sealed:** $2,236.50
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/silent-assault-black
+
+### 56. Dragon Feet [Homebrew]
+
+<img src="../../assets/images/nes-top-20/dragon-feet-homebrew.jpg" width="180">
+
+- **Loose:** $300.00
+- **CIB:** —
+- **New/sealed:** —
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/dragon-feet-homebrew
+
+### 57. Tecmo NBA Basketball [N7]
+
+<img src="../../assets/images/nes-top-20/tecmo-nba-basketball-n7.jpg" width="180">
+
+- **Loose:** $299.99
+- **CIB:** $741.34
+- **New/sealed:** $2,965.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/tecmo-nba-basketball-n7
+
+### 58. Secret Scout [Blue]
+
+<img src="../../assets/images/nes-top-20/secret-scout-blue.jpg" width="180">
+
+- **Loose:** $295.06
+- **CIB:** $1,032.61
+- **New/sealed:** $4,189.43
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/secret-scout-blue
+
+### 59. Moon Ranger
+
+<img src="../../assets/images/nes-top-20/moon-ranger.jpg" width="180">
+
+- **Loose:** $290.00
+- **CIB:** $372.04
+- **New/sealed:** $1,488.00
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/moon-ranger
+
+### 60. Nintendo NES Test Market Console
+
+<img src="../../assets/images/nes-top-20/nintendo-nes-test-market-console.jpg" width="180">
+
+- **Loose:** $283.24
+- **CIB:** $749.50
+- **New/sealed:** $1,899.99
+- **What to look for:** High-value NES target. Confirm exact title/variant, authenticity, label condition, and sold comps before paying up.
+- **Caution:** Authenticate before paying serious money; high-value NES carts are common repro targets.
+- **Value page:** https://www.pricecharting.com/game/nes/nintendo-nes-test-market-console
 
 ## NES authentication checklist
 

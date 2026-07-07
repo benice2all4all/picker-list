@@ -11,7 +11,7 @@ Print these first:
 1. [`docs/printable/picker-pocket-checklist.md`](docs/printable/picker-pocket-checklist.md) — fastest 1-page field checklist.
 2. [`docs/printable/high-value-category-cheatsheet.md`](docs/printable/high-value-category-cheatsheet.md) — what categories to chase and what to ignore.
 3. [`docs/printable/pokemon-card-field-guide.md`](docs/printable/pokemon-card-field-guide.md) — quick Pokémon card targets, red flags, and buy rules.
-4. [`docs/category-guides/nes-top-20-most-valuable.md`](docs/category-guides/nes-top-20-most-valuable.md) — top 60 NES games/cartridges with images and values.
+4. [`docs/category-guides/nes-top-20-most-valuable.md`](docs/category-guides/nes-top-20-most-valuable.md) — top 200 NES games/cartridges with images and values.
 5. [`docs/printable/estate-sale-walkthrough-route.md`](docs/printable/estate-sale-walkthrough-route.md) — order to hit rooms so you do not miss the best stuff.
 6. [`docs/printable/item-evaluation-sheet.md`](docs/printable/item-evaluation-sheet.md) — blank worksheet for writing down comps, condition, and max bid.
 

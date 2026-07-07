@@ -1,36 +1,44 @@
 import requests, re, json
 from pathlib import Path
-from urllib.parse import urljoin
-from bs4 import BeautifulSoup
 
 repo = Path(__file__).resolve().parents[1]
 outdoc = repo / 'docs/category-guides/nes-top-20-most-valuable.md'
 assetdir = repo / 'assets/images/nes-top-20'
 assetdir.mkdir(parents=True, exist_ok=True)
-ENTRY_COUNT = 60
+ENTRY_COUNT = 200
 CHECKED_DATE = '2026-07-07'
 
 url = 'https://www.pricecharting.com/console/nes?sort=highest-price'
-r = requests.get(url, headers={'User-Agent': 'Mozilla/5.0'}, timeout=30)
-r.raise_for_status()
-soup = BeautifulSoup(r.text, 'html.parser')
 
 rows = []
-for tr in soup.select('#games_table tr')[1:]:
-    tds = tr.find_all('td')
-    if len(tds) < 5:
-        continue
-    a = tds[1].find('a')
-    title = tds[1].get_text(' ', strip=True)
-    href = urljoin(url, a['href']) if a and a.get('href') else ''
-    loose = tds[2].get_text(' ', strip=True)
-    cib = tds[3].get_text(' ', strip=True)
-    new = tds[4].get_text(' ', strip=True)
-    img = tds[0].find('img')
-    imgsrc = urljoin(url, img['src']) if img and img.get('src') else ''
-    if imgsrc:
-        imgsrc = imgsrc.replace('/60.jpg', '/240.jpg')
-    rows.append(dict(title=title, href=href, loose=loose, cib=cib, new=new, img=imgsrc))
+cursor = None
+while len(rows) < ENTRY_COUNT:
+    page_url = f'{url}&format=json'
+    if cursor:
+        page_url += f'&cursor={cursor}'
+    r = requests.get(page_url, headers={'User-Agent': 'Mozilla/5.0'}, timeout=30)
+    r.raise_for_status()
+    data = r.json()
+    products = data.get('products', [])
+    if not products:
+        break
+    for product in products:
+        title = product.get('productName', '').strip()
+        product_uri = product.get('productUri', '').strip()
+        href = f'https://www.pricecharting.com/game/nes/{product_uri}' if product_uri else ''
+        loose = product.get('price1', '')
+        new = product.get('price2', '')
+        cib = product.get('price3', '')
+        imgsrc = product.get('imageUri', '')
+        if imgsrc:
+            imgsrc = imgsrc.replace('/60.jpg', '/240.jpg')
+        rows.append(dict(title=title, href=href, loose=loose, cib=cib, new=new, img=imgsrc))
+        if len(rows) >= ENTRY_COUNT:
+            break
+    next_cursor = data.get('cursor')
+    if not next_cursor or next_cursor == cursor:
+        break
+    cursor = next_cursor
 rows = rows[:ENTRY_COUNT]
 
 def slugify(s):
@@ -69,7 +77,7 @@ notes = {
 }
 
 lines = []
-lines.append('# Top 60 Most Valuable NES Games & Cartridges')
+lines.append(f'# Top {ENTRY_COUNT} Most Valuable NES Games & Cartridges')
 lines.append('')
 lines.append('Printable picker guide for spotting high-value NES targets at estate sales, garage sales, flea markets, thrift stores, and game lots.')
 lines.append('')

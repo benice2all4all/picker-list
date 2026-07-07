@@ -2,6 +2,8 @@
 
 ## Video games
 
+See also: [`nes-top-20-most-valuable.md`](nes-top-20-most-valuable.md) for a printable image/value guide to the biggest NES targets.
+
 ### Chase systems
 - NES, SNES, N64, GameCube
 - Game Boy, Game Boy Color, Game Boy Advance, DS, 3DS
